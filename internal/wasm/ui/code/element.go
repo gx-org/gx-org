@@ -23,6 +23,7 @@ import (
 	"go/token"
 	"runtime/debug"
 	"strings"
+	"sync/atomic"
 	"unicode/utf16"
 
 	"github.com/gomlx/compute/gobackend"
@@ -45,6 +46,8 @@ type Code struct {
 	out *Output
 
 	bld *builder.Builder
+	// compiled is the code compiled last, to display hover information.
+	compiled atomic.Pointer[compiledCode]
 }
 
 func New(gui *ui.UI, parent dom.HTMLElement) *Code {
@@ -76,6 +79,9 @@ func (cd *Code) compile(src string) error {
 func (cd *Code) compileCode(src string) (*ir.Package, error) {
 	pkg := cd.bld.NewIncrementalPackage("main")
 	err := pkg.Build(src)
+	// Keep the intermediate representation, even if it is incomplete
+	// because of errors, to display hover information about the code.
+	cd.compiled.Store(&compiledCode{src: src, file: sourceFile(pkg.IR())})
 	anns, rngs := errorAnnotations(src, err)
 	cd.src.editor.SetAnnotations(anns)
 	cd.src.editor.SetErrorMarkers(rngs)

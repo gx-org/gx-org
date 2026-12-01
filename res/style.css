@@ -85,6 +85,31 @@ body {
 	background-color: #e51400;
 }
 
+/* Hover information about the code under the mouse, displayed by the editor
+   in a tooltip (styled by ACE, see .ace_tooltip). */
+.editor_hover {
+	font-size: 14px;
+}
+
+/* Same font as the code in the editor. */
+.editor_hover pre {
+	margin: 0;
+	font: 12px/normal Monaco, Menlo, "Ubuntu Mono", Consolas, "Source Code Pro", monospace;
+}
+
+.editor_hover_declared_by {
+	color: dimgray;
+	font-size: 12px;
+}
+
+/* Lines separating the documentation and the code snippet from the rest. */
+.editor_hover .editor_hover_doc,
+.editor_hover .editor_hover_snippet {
+	border-top: 1px solid lightgray;
+	margin-top: 4px;
+	padding-top: 4px;
+}
+
 .code_container {
 	grid-area: code;
 	display: flex;

@@ -18,6 +18,7 @@ package editor
 
 import (
 	"fmt"
+	"syscall/js"
 
 	"github.com/gx-org/gx-org/internal/wasm/ace"
 	"github.com/gx-org/gx-org/internal/wasm/ui"
@@ -124,4 +125,17 @@ func (ed *Editor) SetErrorMarkers(rngs []ace.Range) {
 	for _, rng := range rngs {
 		ed.errorMarkers = append(ed.errorMarkers, session.AddMarker(rng, errorMarkerClass))
 	}
+}
+
+// SetHoverProvider displays a tooltip when the mouse rests over the code.
+// The provider returns the tooltip at a row and a column of the code:
+// the range of code it is about and its content (see ace.HoverProvider).
+func (ed *Editor) SetHoverProvider(provider func(row, column int) (ace.Range, dom.Node, bool)) {
+	ed.ace.SetHoverProvider(func(row, column int) (ace.Range, js.Value, bool) {
+		rng, content, ok := provider(row, column)
+		if !ok {
+			return ace.Range{}, js.Undefined(), false
+		}
+		return rng, content.Underlying(), true
+	})
 }
