@@ -36,6 +36,7 @@ func newSource(code *Code, parent dom.Element) *Source {
 		container: code.gui.CreateDIV(parent, ui.Class("code_source_textinput_container")),
 	}
 	s.editor = editor.New(code.gui, s.container, s.updateCode, s.runCode)
+	s.editor.SetHoverProvider(code.hoverTooltip)
 	s.control = code.gui.CreateDIV(parent,
 		ui.Class("code_source_controls_container"),
 	)
