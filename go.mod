@@ -6,9 +6,9 @@ require (
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332
-	github.com/gomlx/compute v0.1.14
+	github.com/gomlx/compute v0.1.33
 	github.com/google/go-cmp v0.7.0
-	github.com/gx-org/gx v0.6.2-0.20261120172234-a67b9b86a5bd
+	github.com/gx-org/gx v0.6.2-0.20261201163852-e64ca233f4f7
 	github.com/pkg/errors v0.9.1
 	honnef.co/go/js/dom/v2 v2.0.0-20250304181735-b5e52f05e89d
 )

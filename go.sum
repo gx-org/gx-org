@@ -15,6 +15,8 @@ github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332 h1:2bMNZuwlvpx
 github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332/go.mod h1:zLCvXLlUnS5tvOi4hpJgzzpJsq0+dliwn85VbPh1JbQ=
 github.com/gomlx/compute v0.1.14 h1:r7vPCpi6Pup8kKbfvvpv5H9xy9kcnqulBY0iMuF+cf8=
 github.com/gomlx/compute v0.1.14/go.mod h1:+IyIusGBr70LPqKcULueB2VTTXmJ3HqOdPmRM8O1Sug=
+github.com/gomlx/compute v0.1.33 h1:IN85EALTJtcY8oan6d45L1Fxxa16voiWrVl0MklxS44=
+github.com/gomlx/compute v0.1.33/go.mod h1:fzjvKz/KXBeY6mrgnDovo5wNKG/hs77A32MGLXyMp08=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 github.com/gx-org/gx v0.6.2-0.20261023083926-603021fcf719 h1:2mYp91xaDxWuYnVoTdrgRMJ2IEuZ0OyFGxF2s461J0A=
@@ -27,6 +29,8 @@ github.com/gx-org/gx v0.6.2-0.20261120152316-e18cc684dc8e h1:NUSFR+znXXd9Aktt9xC
 github.com/gx-org/gx v0.6.2-0.20261120152316-e18cc684dc8e/go.mod h1:GaxfSlgPUp89A52oWCPcUToQSw6LUo4cQcHiMez8ehs=
 github.com/gx-org/gx v0.6.2-0.20261120172234-a67b9b86a5bd h1:/iCXxSovCwjmhXnkklk84i2d0rdkNpFRMGbcrN9dk0I=
 github.com/gx-org/gx v0.6.2-0.20261120172234-a67b9b86a5bd/go.mod h1:GaxfSlgPUp89A52oWCPcUToQSw6LUo4cQcHiMez8ehs=
+github.com/gx-org/gx v0.6.2-0.20261201163852-e64ca233f4f7 h1:+k36A2sYNnwsvB4rQRwuwv2pfLuSnUHTlW3Qm2nI0gQ=
+github.com/gx-org/gx v0.6.2-0.20261201163852-e64ca233f4f7/go.mod h1:ORwzLwI03dg6fE7Fpe9pgI1SK/w3aQMMb0m2pmbgK9c=
 github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUqJM=
 github.com/hexops/gotextdiff v1.0.3/go.mod h1:pSWU5MAI3yDq+fZBTazCSJysOMbxWL1BSow5/V2vxeg=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=

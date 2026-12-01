@@ -16,7 +16,7 @@ func loss(l Linear) float32 {
 }
 
 func sgd(params, grads Linear, lr float32) Linear {
-	for _, k := range reflect.Leaves[Linear]() {
+	for _, k := range reflect.Arrays[Linear, float32]() {
 		params[k] -= lr * grads[k]
 	}
 	return params

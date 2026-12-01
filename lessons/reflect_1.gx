@@ -20,7 +20,7 @@ func Main() Params {
 		},
 		Scale: 1,
 	}
-	for _, k := range reflect.Leaves[Params]() {
+	for _, k := range reflect.Arrays[Params, float32]() {
 		p[k] *= 2
 	}
 	return p
