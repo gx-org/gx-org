@@ -1,4 +1,4 @@
 package buildtime
 
 // BuildTime at which the WASM file has been generated.
-const BuildTime = "2026-12-23 22:23:43"
+const BuildTime = "2026-12-23 22:27:57"
